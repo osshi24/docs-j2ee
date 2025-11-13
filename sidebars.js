@@ -16,6 +16,7 @@
  */
 const sidebars = {
   tutorialSidebar: [
+    'index',
     'j2ee',
   ],
 };

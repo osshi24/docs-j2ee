@@ -88,7 +88,7 @@ const config = {
             items: [
               {
                 label: 'J2EE API Documentation',
-                to: '/docs/j2ee',
+                to: '/j2ee',
               },
             ],
           },
